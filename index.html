@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" href="favicon.ico" type="image/x-icon">
-  <title>Machina for Grêmio — Sports Intelligence Dashboard</title>
+  <title>Machina for Corinthians — Sports Intelligence Dashboard</title>
   <script>
     // Prevent flash of wrong theme — runs before render
     (function() {
@@ -20,8 +20,8 @@
       theme: {
         extend: {
           colors: {
-            gremio: { blue: '#0D80BF', dark: '#005A8E', light: '#33B5FF', gold: '#F8C300', silver: '#ABAAAA', bg: '#050A14' },
-            surface: { 1: '#0A1628', 2: '#0F1D33', 3: '#142640', card: 'rgba(10,22,40,0.8)' }
+            corinthians: { main: '#FFFFFF', dark: '#111111', light: '#E5E5E5', gold: '#D4AF37', silver: '#A3A3A3', bg: '#000000' },
+            surface: { 1: '#111111', 2: '#1a1a1a', 3: '#222222', card: 'rgba(17,17,17,0.8)' }
           },
           fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] }
         }
@@ -31,54 +31,56 @@
   <style>
     /* ===== THEME VARIABLES ===== */
     :root {
-      --gremio-blue: #0D80BF;
-      --bg-primary: #050A14;
-      --bg-surface: #0A1628;
+      --cor-main: #FFFFFF;
+      --cor-dark: #111111;
+      --cor-bg: #000000;
+      --bg-primary: #050505;
+      --bg-surface: #111111;
       --text-primary: #ffffff;
-      --glass-bg: rgba(10,22,40,0.6);
-      --glass-strong-bg: rgba(10,22,40,0.85);
-      --glass-border: rgba(13,128,191,0.10);
-      --glass-strong-border: rgba(13,128,191,0.15);
+      --glass-bg: rgba(17,17,17,0.6);
+      --glass-strong-bg: rgba(17,17,17,0.85);
+      --glass-border: rgba(255,255,255,0.10);
+      --glass-strong-border: rgba(255,255,255,0.15);
       --bar-bg: #1f2937;
-      --hero-bg: linear-gradient(135deg, #050A14 0%, #0A1628 30%, rgba(13,128,191,0.06) 60%, #050A14 100%);
-      --section-alt-bg: rgba(10,22,40,0.3);
+      --hero-bg: linear-gradient(135deg, #050505 0%, #111111 30%, rgba(255,255,255,0.06) 60%, #050505 100%);
+      --section-alt-bg: rgba(17,17,17,0.3);
       --code-bg: rgba(0,0,0,0.3);
       --stat-item: rgba(255,255,255,0.03);
       --border-subtle: rgba(255,255,255,0.05);
       --border-table: rgba(255,255,255,0.03);
       --hover-row: rgba(255,255,255,0.02);
-      --scroll-track: #0A1628;
-      --scroll-thumb: rgba(13,128,191,0.25);
+      --scroll-track: #111111;
+      --scroll-thumb: rgba(255,255,255,0.25);
     }
     [data-theme="light"] {
-      --bg-primary: #f0f7ff;
+      --bg-primary: #f8f9fa;
       --bg-surface: #ffffff;
       --text-primary: #0a0f1a;
       --glass-bg: rgba(255,255,255,0.82);
       --glass-strong-bg: rgba(255,255,255,0.96);
-      --glass-border: rgba(13,128,191,0.18);
-      --glass-strong-border: rgba(13,128,191,0.28);
-      --bar-bg: #c8d6e3;
-      --hero-bg: linear-gradient(135deg, #f0f7ff 0%, #dbeeff 30%, rgba(13,128,191,0.10) 60%, #f0f7ff 100%);
-      --section-alt-bg: rgba(219,238,255,0.45);
-      --code-bg: rgba(13,128,191,0.06);
-      --stat-item: rgba(13,128,191,0.05);
-      --border-subtle: rgba(13,128,191,0.12);
-      --border-table: rgba(13,128,191,0.08);
-      --hover-row: rgba(13,128,191,0.04);
-      --scroll-track: #dbeeff;
-      --scroll-thumb: rgba(13,128,191,0.30);
+      --glass-border: rgba(255,255,255,0.18);
+      --glass-strong-border: rgba(255,255,255,0.28);
+      --bar-bg: #dee2e6;
+      --hero-bg: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 30%, rgba(255,255,255,0.10) 60%, #f8f9fa 100%);
+      --section-alt-bg: rgba(0,0,0,0.03);
+      --code-bg: rgba(255,255,255,0.06);
+      --stat-item: rgba(255,255,255,0.05);
+      --border-subtle: rgba(255,255,255,0.12);
+      --border-table: rgba(255,255,255,0.08);
+      --hover-row: rgba(255,255,255,0.04);
+      --scroll-track: #e9ecef;
+      --scroll-thumb: rgba(255,255,255,0.30);
     }
 
     /* ===== BASE STYLES ===== */
     body { font-family: 'Inter', system-ui, sans-serif; background: var(--bg-primary); color: var(--text-primary); transition: background-color 0.3s, color 0.3s; }
     .glass { background: var(--glass-bg); backdrop-filter: blur(20px); border: 1px solid var(--glass-border); transition: background 0.3s, border-color 0.3s; }
     .glass-strong { background: var(--glass-strong-bg); backdrop-filter: blur(30px); border: 1px solid var(--glass-strong-border); transition: background 0.3s, border-color 0.3s; }
-    .glow { box-shadow: 0 0 40px rgba(13,128,191,0.15), 0 0 80px rgba(13,128,191,0.05); }
-    .glow-text { text-shadow: 0 0 30px rgba(13,128,191,0.5); }
-    .gradient-border { background: linear-gradient(135deg, rgba(13,128,191,0.3), transparent 60%); padding: 1px; }
+    .glow { box-shadow: 0 0 40px rgba(255,255,255,0.15), 0 0 80px rgba(255,255,255,0.05); }
+    .glow-text { text-shadow: 0 0 30px rgba(255,255,255,0.5); }
+    .gradient-border { background: linear-gradient(135deg, rgba(255,255,255,0.3), transparent 60%); padding: 1px; }
     .gradient-border > div { background: var(--bg-surface); border-radius: inherit; }
-    .stat-bar { background: linear-gradient(90deg, #0D80BF, #33B5FF); border-radius: 4px; transition: width 1s ease; }
+    .stat-bar { background: linear-gradient(90deg, #FFFFFF, #A3A3A3); border-radius: 4px; transition: width 1s ease; }
     .result-W { background: rgba(16,185,129,0.15); border-color: rgba(16,185,129,0.3); }
     .result-D { background: rgba(245,158,11,0.15); border-color: rgba(245,158,11,0.3); }
     .result-L { background: rgba(239,68,68,0.15); border-color: rgba(239,68,68,0.3); }
@@ -88,17 +90,17 @@
     .hero-gradient { background: var(--hero-bg); }
     .fade-in { animation: fadeIn 0.6s ease forwards; opacity: 0; }
     @keyframes fadeIn { to { opacity: 1; } }
-    .section-title::before { content: ''; display: inline-block; width: 4px; height: 24px; background: #0D80BF; border-radius: 2px; margin-right: 12px; vertical-align: middle; }
+    .section-title::before { content: ''; display: inline-block; width: 4px; height: 24px; background: #FFFFFF; border-radius: 2px; margin-right: 12px; vertical-align: middle; }
     ::-webkit-scrollbar { width: 6px; }
     ::-webkit-scrollbar-track { background: var(--scroll-track); }
     ::-webkit-scrollbar-thumb { background: var(--scroll-thumb); border-radius: 3px; }
-    .highlight-row { background: rgba(13,128,191,0.08) !important; border-left: 3px solid #0D80BF; }
+    .highlight-row { background: rgba(255,255,255,0.08) !important; border-left: 3px solid #FFFFFF; }
     .pitch { background: linear-gradient(180deg, #1a5e2a 0%, #1d6b30 25%, #1a5e2a 50%, #1d6b30 75%, #1a5e2a 100%); border: 2px solid rgba(255,255,255,0.3); border-radius: 12px; }
     .pitch, .pitch * { color: white !important; }
     .timeline-dot { width: 12px; height: 12px; border-radius: 50%; border: 2px solid; }
     .nav-link { transition: color 0.2s, border-color 0.2s; }
-    .nav-link:hover { color: #0D80BF; }
-    .tab-active { color: #0D80BF; border-bottom: 2px solid #0D80BF; }
+    .nav-link:hover { color: #FFFFFF; }
+    .tab-active { color: #FFFFFF; border-bottom: 2px solid #FFFFFF; }
 
     /* ===== THEME TOGGLE BUTTON ===== */
     .theme-toggle { background: none; border: 1px solid var(--glass-border); border-radius: 8px; width: 34px; height: 34px; cursor: pointer; display: flex; align-items: center; justify-content: center; color: var(--text-primary); transition: background 0.2s, border-color 0.2s; padding: 0; flex-shrink: 0; }
@@ -125,7 +127,7 @@
     [data-theme="light"] .bg-surface-1\/30 { background-color: var(--section-alt-bg) !important; }
     [data-theme="light"] .bg-black\/30 { background-color: var(--code-bg) !important; }
     [data-theme="light"] .bg-white\/\[0\.03\] { background-color: var(--stat-item) !important; }
-    [data-theme="light"] .bg-white\/5 { background-color: rgba(13,128,191,0.06) !important; }
+    [data-theme="light"] .bg-white\/5 { background-color: rgba(255,255,255,0.06) !important; }
     [data-theme="light"] .border-white\/5 { border-color: var(--border-subtle) !important; }
     [data-theme="light"] .border-white\/\[0\.03\] { border-color: var(--border-table) !important; }
     [data-theme="light"] .hover\:bg-white\/\[0\.02\]:hover { background-color: var(--hover-row) !important; }
@@ -143,7 +145,7 @@
         <div class="flex items-center gap-3">
           <img src="logo-grey.svg" class="h-8 logo-dark" alt="Machina">
           <img src="machina-logo-dark.svg" class="h-8 logo-light" alt="Machina">
-          <span class="text-sm font-semibold tracking-wide"><span class="text-gremio-blue">for</span> GRÊMIO</span>
+          <span class="text-sm font-semibold tracking-wide"><span class="text-white">for</span> CORINTHIANS</span>
         </div>
         <div class="hidden md:flex items-center gap-6 text-sm text-gray-400">
           <a href="#overview" class="nav-link border-b-2 border-transparent pb-1">Overview</a>
@@ -154,7 +156,7 @@
         </div>
         <div class="flex items-center gap-3">
           <span class="text-xs text-gray-500 hidden sm:block">Powered by</span>
-          <span class="text-xs font-medium text-gremio-blue hidden sm:block">sports-skills</span>
+          <span class="text-xs font-medium text-white hidden sm:block">sports-skills</span>
           <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema claro/escuro">
             <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="17" height="17"><path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" /></svg>
             <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="17" height="17"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" /></svg>
@@ -168,9 +170,9 @@
   <section id="overview" class="hero-gradient pt-24 pb-16 relative overflow-hidden">
     <!-- Background pattern -->
     <div class="absolute inset-0 opacity-5">
-      <div class="absolute top-20 right-20 w-96 h-96 rounded-full border border-gremio-blue/20"></div>
-      <div class="absolute top-40 right-40 w-64 h-64 rounded-full border border-gremio-blue/10"></div>
-      <div class="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-gremio-blue/30 to-transparent"></div>
+      <div class="absolute top-20 right-20 w-96 h-96 rounded-full border border-white/20"></div>
+      <div class="absolute top-40 right-40 w-64 h-64 rounded-full border border-white/10"></div>
+      <div class="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-white/30 to-transparent"></div>
     </div>
 
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
@@ -178,21 +180,21 @@
         <!-- Team Info -->
         <div class="flex-1 text-center lg:text-left">
           <div class="flex items-center gap-4 justify-center lg:justify-start mb-6">
-            <img src="https://a.espncdn.com/i/teamlogos/soccer/500/6273.png" alt="Grêmio" class="w-24 h-24 drop-shadow-2xl">
+            <img src="https://a.espncdn.com/i/teamlogos/soccer/500/874.png" alt="Corinthians" class="w-24 h-24 drop-shadow-2xl">
             <div>
-              <h1 class="text-4xl sm:text-5xl font-black tracking-tight">GRÊMIO</h1>
-              <p class="text-gremio-blue font-medium mt-1">Foot-Ball Porto Alegrense</p>
+              <h1 class="text-4xl sm:text-5xl font-black tracking-tight">CORINTHIANS</h1>
+              <p class="text-white font-medium mt-1">Sport Club Corinthians Paulista</p>
             </div>
           </div>
           <p class="text-gray-400 text-lg max-w-lg">
             Dashboard de inteligência esportiva. Dados em tempo real via
-            <span class="text-gremio-blue font-semibold">football-data</span> skill do pacote
+            <span class="text-white font-semibold">football-data</span> skill do pacote
             <span class="text-white font-semibold">sports-skills</span>.
           </p>
           <div class="flex gap-3 mt-6 justify-center lg:justify-start">
-            <span class="px-3 py-1 rounded-full text-xs font-medium glass border border-gremio-blue/20 text-gremio-blue">Serie A Brazil 2026</span>
-            <span class="px-3 py-1 rounded-full text-xs font-medium glass border border-gray-700 text-gray-400">Arena do Grêmio</span>
-            <span class="px-3 py-1 rounded-full text-xs font-medium glass border border-gray-700 text-gray-400">Porto Alegre</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium glass border border-white/20 text-white">Serie A Brazil 2026</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium glass border border-gray-700 text-gray-400">Neo Química Arena</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium glass border border-gray-700 text-gray-400">São Paulo</span>
           </div>
         </div>
 
@@ -203,7 +205,7 @@
             <p class="text-xs text-gray-400 mt-1">Posição</p>
           </div>
           <div class="glass rounded-xl p-4 text-center min-w-[100px]">
-            <p class="text-3xl font-black text-gremio-blue">6</p>
+            <p class="text-3xl font-black text-white">6</p>
             <p class="text-xs text-gray-400 mt-1">Pontos</p>
           </div>
           <div class="glass rounded-xl p-4 text-center min-w-[100px]">
@@ -321,17 +323,17 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <h2 class="section-title text-2xl font-bold mb-8">Match Center</h2>
 
-      <!-- Featured Match: Grêmio 2x1 Atlético-MG — Rodada 4 (event_id: 401841005) -->
+      <!-- Featured Match: Corinthians 2x0 Palmeiras — Rodada 4 (event_id: 401841005) -->
       <div class="glass rounded-2xl p-6 sm:p-8 glow mb-8">
         <div class="text-center mb-6">
-          <span class="text-xs text-gray-500 uppercase tracking-wider">Serie A Brazil — Rodada 4 • 26/02/2026 • Arena do Grêmio</span>
+          <span class="text-xs text-gray-500 uppercase tracking-wider">Serie A Brazil — Rodada 4 • 26/02/2026 • Neo Química Arena</span>
         </div>
 
         <div class="flex items-center justify-center gap-6 sm:gap-12 mb-8">
           <!-- Home -->
           <div class="text-center flex-1">
-            <img src="https://a.espncdn.com/i/teamlogos/soccer/500/6273.png" alt="Grêmio" class="w-16 h-16 sm:w-20 sm:h-20 mx-auto mb-2">
-            <p class="font-bold text-sm sm:text-base">Grêmio</p>
+            <img src="https://a.espncdn.com/i/teamlogos/soccer/500/874.png" alt="Corinthians" class="w-16 h-16 sm:w-20 sm:h-20 mx-auto mb-2">
+            <p class="font-bold text-sm sm:text-base">Corinthians</p>
             <p class="text-[10px] text-gray-500">MANDANTE</p>
           </div>
           <!-- Score -->
@@ -339,14 +341,14 @@
             <div class="flex items-center gap-3">
               <span class="text-4xl sm:text-6xl font-black">2</span>
               <span class="text-2xl sm:text-3xl text-gray-600 font-light">×</span>
-              <span class="text-4xl sm:text-6xl font-black">1</span>
+              <span class="text-4xl sm:text-6xl font-black">0</span>
             </div>
             <span class="text-xs text-emerald-400 font-medium mt-2 inline-block">VITÓRIA</span>
           </div>
           <!-- Away -->
           <div class="text-center flex-1">
-            <img src="https://a.espncdn.com/i/teamlogos/soccer/500/7632.png" alt="Atlético-MG" class="w-16 h-16 sm:w-20 sm:h-20 mx-auto mb-2">
-            <p class="font-bold text-sm sm:text-base">Atlético-MG</p>
+            <img src="https://a.espncdn.com/i/teamlogos/soccer/500/2029.png" alt="Palmeiras" class="w-16 h-16 sm:w-20 sm:h-20 mx-auto mb-2">
+            <p class="font-bold text-sm sm:text-base">Palmeiras</p>
             <p class="text-[10px] text-gray-500">VISITANTE</p>
           </div>
         </div>
@@ -356,7 +358,7 @@
           <div class="flex items-center gap-3">
             <span class="text-sm font-bold w-12 text-right">63.4%</span>
             <div class="flex-1 flex h-2 rounded-full overflow-hidden bg-gray-800">
-              <div class="bg-gremio-blue rounded-l-full" style="width: 63.4%"></div>
+              <div class="bg-white rounded-l-full" style="width: 63.4%"></div>
               <div class="bg-amber-700 rounded-r-full" style="width: 36.6%"></div>
             </div>
             <span class="text-sm font-bold w-12">36.6%</span>
@@ -366,7 +368,7 @@
           <div class="flex items-center gap-3">
             <span class="text-sm font-bold w-12 text-right">7</span>
             <div class="flex-1 flex h-2 rounded-full overflow-hidden bg-gray-800">
-              <div class="bg-gremio-blue rounded-l-full" style="width: 77.8%"></div>
+              <div class="bg-white rounded-l-full" style="width: 77.8%"></div>
               <div class="bg-amber-700 rounded-r-full" style="width: 22.2%"></div>
             </div>
             <span class="text-sm font-bold w-12">2</span>
@@ -376,7 +378,7 @@
           <div class="flex items-center gap-3">
             <span class="text-sm font-bold w-12 text-right">6</span>
             <div class="flex-1 flex h-2 rounded-full overflow-hidden bg-gray-800">
-              <div class="bg-gremio-blue rounded-l-full" style="width: 66.7%"></div>
+              <div class="bg-white rounded-l-full" style="width: 66.7%"></div>
               <div class="bg-amber-700 rounded-r-full" style="width: 33.3%"></div>
             </div>
             <span class="text-sm font-bold w-12">3</span>
@@ -386,7 +388,7 @@
           <div class="flex items-center gap-3">
             <span class="text-sm font-bold w-12 text-right">481</span>
             <div class="flex-1 flex h-2 rounded-full overflow-hidden bg-gray-800">
-              <div class="bg-gremio-blue rounded-l-full" style="width: 62.9%"></div>
+              <div class="bg-white rounded-l-full" style="width: 62.9%"></div>
               <div class="bg-amber-700 rounded-r-full" style="width: 37.1%"></div>
             </div>
             <span class="text-sm font-bold w-12">284</span>
@@ -396,7 +398,7 @@
           <div class="flex items-center gap-3">
             <span class="text-sm font-bold w-12 text-right">14</span>
             <div class="flex-1 flex h-2 rounded-full overflow-hidden bg-gray-800">
-              <div class="bg-gremio-blue rounded-l-full" style="width: 73.7%"></div>
+              <div class="bg-white rounded-l-full" style="width: 73.7%"></div>
               <div class="bg-amber-700 rounded-r-full" style="width: 26.3%"></div>
             </div>
             <span class="text-sm font-bold w-12">5</span>
@@ -409,24 +411,24 @@
           <h3 class="text-sm font-semibold text-gray-400 mb-4 text-center uppercase tracking-wider">Disciplinar</h3>
           <div class="max-w-2xl mx-auto space-y-3">
             <div class="flex items-center gap-3">
-              <span class="text-xs text-gray-500 w-10 text-right">GRE</span>
+              <span class="text-xs text-gray-500 w-10 text-right">COR</span>
               <div class="timeline-dot bg-yellow-500 border-yellow-400"></div>
-              <span class="text-sm"><span class="font-semibold text-yellow-400">4 AMARELOS</span> — Grêmio</span>
+              <span class="text-sm"><span class="font-semibold text-yellow-400">4 AMARELOS</span> — Corinthians</span>
             </div>
             <div class="flex items-center gap-3">
               <span class="text-xs text-gray-500 w-10 text-right">CAM</span>
               <div class="timeline-dot bg-red-600 border-red-500"></div>
-              <span class="text-sm"><span class="font-semibold text-red-400">EXPULSÃO</span> — Atlético-MG <span class="text-gray-500">(1 cartão vermelho)</span></span>
+              <span class="text-sm"><span class="font-semibold text-red-400">EXPULSÃO</span> — Palmeiras <span class="text-gray-500">(1 cartão vermelho)</span></span>
             </div>
             <div class="flex items-center gap-3">
-              <span class="text-xs text-gray-500 w-10 text-right">GRE</span>
-              <div class="timeline-dot bg-gremio-blue border-gremio-light"></div>
-              <span class="text-sm"><span class="font-semibold text-gremio-blue">1 DEFESA</span> — Weverton <span class="text-gray-500">(Goleiro)</span></span>
+              <span class="text-xs text-gray-500 w-10 text-right">COR</span>
+              <div class="timeline-dot bg-white border-gray-300"></div>
+              <span class="text-sm"><span class="font-semibold text-white">1 DEFESA</span> — Hugo Souza <span class="text-gray-500">(Goleiro)</span></span>
             </div>
             <div class="flex items-center gap-3">
               <span class="text-xs text-gray-500 w-10 text-right">CAM</span>
               <div class="timeline-dot bg-amber-700 border-amber-600"></div>
-              <span class="text-sm"><span class="font-semibold text-amber-400">5 DEFESAS</span> — Éverson <span class="text-gray-500">(Goleiro)</span></span>
+              <span class="text-sm"><span class="font-semibold text-amber-400">5 DEFESAS</span> — Weverton <span class="text-gray-500">(Goleiro)</span></span>
             </div>
           </div>
         </div>
@@ -434,7 +436,7 @@
 
       <!-- Formation — escalação real via get_event_lineups (event_id: 401841005) -->
       <div class="glass rounded-2xl p-6 sm:p-8">
-        <h3 class="text-lg font-bold mb-6 text-center">Escalação — 4-2-3-1 <span class="text-sm font-normal text-gray-500">vs Atlético-MG</span></h3>
+        <h3 class="text-lg font-bold mb-6 text-center">Escalação — 4-2-3-1 <span class="text-sm font-normal text-gray-500">vs Palmeiras</span></h3>
         <div class="pitch max-w-lg mx-auto p-6 relative" style="min-height: 500px;">
           <!-- Pitch markings -->
           <div class="absolute inset-x-6 top-1/2 h-px bg-white/20"></div>
@@ -444,52 +446,52 @@
 
           <!-- GK -->
           <div class="absolute bottom-4 left-1/2 -translate-x-1/2 text-center">
-            <div class="w-10 h-10 rounded-full bg-gremio-blue/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">1</div>
-            <p class="text-[9px] mt-1 text-white/80 font-medium">Weverton</p>
+            <div class="w-10 h-10 rounded-full bg-white/80 text-black border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">1</div>
+            <p class="text-[9px] mt-1 text-white/80 font-medium">Hugo Souza</p>
           </div>
           <!-- Defenders (4): LB Marlon | CB Viery | CB G.Martins | RB Pavón -->
           <div class="absolute bottom-[100px] left-[8%] text-center">
-            <div class="w-10 h-10 rounded-full bg-gremio-blue/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">23</div>
-            <p class="text-[9px] mt-1 text-white/80 font-medium">Marlon</p>
+            <div class="w-10 h-10 rounded-full bg-white/80 text-black border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">21</div>
+            <p class="text-[9px] mt-1 text-white/80 font-medium">Bidu</p>
           </div>
           <div class="absolute bottom-[100px] left-[30%] text-center">
-            <div class="w-10 h-10 rounded-full bg-gremio-blue/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">44</div>
-            <p class="text-[9px] mt-1 text-white/80 font-medium">Viery</p>
+            <div class="w-10 h-10 rounded-full bg-white/80 text-black border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">3</div>
+            <p class="text-[9px] mt-1 text-white/80 font-medium">G. Paulista</p>
           </div>
           <div class="absolute bottom-[100px] right-[30%] text-center">
-            <div class="w-10 h-10 rounded-full bg-gremio-blue/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">53</div>
-            <p class="text-[9px] mt-1 text-white/80 font-medium">G. Martins</p>
+            <div class="w-10 h-10 rounded-full bg-white/80 text-black border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">5</div>
+            <p class="text-[9px] mt-1 text-white/80 font-medium">A. Ramalho</p>
           </div>
           <div class="absolute bottom-[100px] right-[8%] text-center">
-            <div class="w-10 h-10 rounded-full bg-gremio-blue/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">7</div>
-            <p class="text-[9px] mt-1 text-white/80 font-medium">Pavón</p>
+            <div class="w-10 h-10 rounded-full bg-white/80 text-black border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">23</div>
+            <p class="text-[9px] mt-1 text-white/80 font-medium">Fagner</p>
           </div>
           <!-- Double Pivot (2): DM Noriega | CM Nardoni -->
           <div class="absolute bottom-[195px] left-[28%] text-center">
-            <div class="w-10 h-10 rounded-full bg-gremio-blue/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">19</div>
-            <p class="text-[9px] mt-1 text-white/80 font-medium">Noriega</p>
+            <div class="w-10 h-10 rounded-full bg-white/80 text-black border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">14</div>
+            <p class="text-[9px] mt-1 text-white/80 font-medium">Raniele</p>
           </div>
           <div class="absolute bottom-[195px] right-[28%] text-center">
-            <div class="w-10 h-10 rounded-full bg-gremio-blue/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">5</div>
-            <p class="text-[9px] mt-1 text-white/80 font-medium">Nardoni</p>
+            <div class="w-10 h-10 rounded-full bg-white/80 text-black border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">80</div>
+            <p class="text-[9px] mt-1 text-white/80 font-medium">A. Santana</p>
           </div>
           <!-- Attacking Mid (3): LM Amuzu | CAM G.Mec | RM Enamorado -->
           <div class="absolute top-[145px] left-[8%] text-center">
-            <div class="w-10 h-10 rounded-full bg-gremio-blue/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">9</div>
-            <p class="text-[9px] mt-1 text-white/80 font-medium">Amuzu</p>
+            <div class="w-10 h-10 rounded-full bg-white/80 text-black border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">11</div>
+            <p class="text-[9px] mt-1 text-white/80 font-medium">Romero</p>
           </div>
           <div class="absolute top-[145px] left-1/2 -translate-x-1/2 text-center">
-            <div class="w-10 h-10 rounded-full bg-gremio-blue/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">37</div>
-            <p class="text-[9px] mt-1 text-white/80 font-medium">G. Mec</p>
+            <div class="w-10 h-10 rounded-full bg-white/80 text-black border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">10</div>
+            <p class="text-[9px] mt-1 text-white/80 font-medium">R. Garro</p>
           </div>
           <div class="absolute top-[145px] right-[8%] text-center">
-            <div class="w-10 h-10 rounded-full bg-gremio-blue/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">99</div>
-            <p class="text-[9px] mt-1 text-white/80 font-medium">Enamorado</p>
+            <div class="w-10 h-10 rounded-full bg-white/80 text-black border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">77</div>
+            <p class="text-[9px] mt-1 text-white/80 font-medium">Coronado</p>
           </div>
           <!-- ST -->
           <div class="absolute top-[45px] left-1/2 -translate-x-1/2 text-center">
-            <div class="w-10 h-10 rounded-full bg-gremio-blue border-2 border-white flex items-center justify-center text-xs font-bold mx-auto shadow-lg shadow-gremio-blue/30">95</div>
-            <p class="text-[9px] mt-1 text-white font-bold">C. Vinícius</p>
+            <div class="w-10 h-10 rounded-full bg-white text-black border-2 border-white flex items-center justify-center text-xs font-bold mx-auto shadow-lg shadow-white/30">9</div>
+            <p class="text-[9px] mt-1 text-white font-bold">Yuri Alberto</p>
           </div>
         </div>
       </div>
@@ -499,13 +501,13 @@
   <!-- GreNal Section -->
   <section class="py-16">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="section-title text-2xl font-bold mb-8">Clássico — GreNal</h2>
+      <h2 class="section-title text-2xl font-bold mb-8">Clássico — Derby Paulista</h2>
 
       <div class="glass rounded-2xl p-6 sm:p-8">
         <div class="text-center mb-4">
           <span class="text-xs text-gray-500 uppercase tracking-wider">Serie A Brazil — Rodada 8 • 11/04/2026</span>
           <div class="mt-2">
-            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gremio-blue/10 border border-gremio-blue/20 text-xs font-semibold text-gremio-blue">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-white border border-white/20 text-xs font-semibold text-white">
               PRÓXIMO CLÁSSICO
             </span>
           </div>
@@ -513,8 +515,8 @@
 
         <div class="flex items-center justify-center gap-6 sm:gap-12 mb-6">
           <div class="text-center flex-1">
-            <img src="https://a.espncdn.com/i/teamlogos/soccer/500/1936.png" alt="Internacional" class="w-16 h-16 mx-auto mb-2">
-            <p class="font-bold">Internacional</p>
+            <img src="https://a.espncdn.com/i/teamlogos/soccer/500/2029.png" alt="Palmeiras" class="w-16 h-16 mx-auto mb-2">
+            <p class="font-bold">Palmeiras</p>
             <p class="text-[10px] text-gray-500">MANDANTE</p>
           </div>
           <div class="text-center">
@@ -523,17 +525,17 @@
               <span class="text-2xl text-gray-600 font-light">×</span>
               <span class="text-5xl font-black text-gray-600">?</span>
             </div>
-            <p class="text-xs text-gray-500 mt-2">11 abr • Beira-Rio</p>
+            <p class="text-xs text-gray-500 mt-2">11 abr • Allianz Parque</p>
           </div>
           <div class="text-center flex-1">
-            <img src="https://a.espncdn.com/i/teamlogos/soccer/500/6273.png" alt="Grêmio" class="w-16 h-16 mx-auto mb-2">
-            <p class="font-bold">Grêmio</p>
+            <img src="https://a.espncdn.com/i/teamlogos/soccer/500/874.png" alt="Corinthians" class="w-16 h-16 mx-auto mb-2">
+            <p class="font-bold">Corinthians</p>
             <p class="text-[10px] text-gray-500">VISITANTE</p>
           </div>
         </div>
 
         <div class="pt-4 border-t border-white/5 text-center">
-          <p class="text-xs text-gray-500">Internacional (18°, 2pts) enfrenta Grêmio (8°, 6pts). <span class="text-gremio-blue font-medium">GreNal 441</span> no Campeonato Brasileiro 2026.</p>
+          <p class="text-xs text-gray-500">Palmeiras (1°, 10pts) enfrenta Corinthians (3°, 7pts). <span class="text-white font-medium">Derby Paulista</span> no Campeonato Brasileiro 2026.</p>
         </div>
       </div>
     </div>
@@ -568,7 +570,7 @@
               </div>
             </div>
             <div class="pt-2 border-t border-white/5">
-              <p class="text-xs text-gray-500">Grêmio venceu <span class="text-white font-semibold">100%</span> em casa (2V 0E 0D) e ainda não pontuou fora.</p>
+              <p class="text-xs text-gray-500">Corinthians venceu <span class="text-white font-semibold">100%</span> em casa (2V 0E 0D) e ainda não pontuou fora.</p>
             </div>
           </div>
         </div>
@@ -607,35 +609,35 @@
           <h3 class="text-sm font-semibold text-gray-400 mb-4 uppercase tracking-wider">Skills Utilizadas</h3>
           <div class="space-y-3">
             <div class="flex items-center gap-3 p-2 rounded-lg bg-white/[0.03]">
-              <div class="w-8 h-8 rounded bg-gremio-blue/20 flex items-center justify-center text-gremio-blue text-xs font-bold">S</div>
+              <div class="w-8 h-8 rounded bg-white/20 text-white flex items-center justify-center text-white text-xs font-bold">S</div>
               <div>
                 <p class="text-sm font-medium">search_team</p>
-                <p class="text-[10px] text-gray-500">Busca do Grêmio por nome</p>
+                <p class="text-[10px] text-gray-500">Busca do Corinthians por nome</p>
               </div>
             </div>
             <div class="flex items-center gap-3 p-2 rounded-lg bg-white/[0.03]">
-              <div class="w-8 h-8 rounded bg-gremio-blue/20 flex items-center justify-center text-gremio-blue text-xs font-bold">T</div>
+              <div class="w-8 h-8 rounded bg-white/20 text-white flex items-center justify-center text-white text-xs font-bold">T</div>
               <div>
                 <p class="text-sm font-medium">get_season_standings</p>
                 <p class="text-[10px] text-gray-500">Classificação completa</p>
               </div>
             </div>
             <div class="flex items-center gap-3 p-2 rounded-lg bg-white/[0.03]">
-              <div class="w-8 h-8 rounded bg-gremio-blue/20 flex items-center justify-center text-gremio-blue text-xs font-bold">R</div>
+              <div class="w-8 h-8 rounded bg-white/20 text-white flex items-center justify-center text-white text-xs font-bold">R</div>
               <div>
                 <p class="text-sm font-medium">get_team_schedule</p>
                 <p class="text-[10px] text-gray-500">Resultados e agenda</p>
               </div>
             </div>
             <div class="flex items-center gap-3 p-2 rounded-lg bg-white/[0.03]">
-              <div class="w-8 h-8 rounded bg-gremio-blue/20 flex items-center justify-center text-gremio-blue text-xs font-bold">M</div>
+              <div class="w-8 h-8 rounded bg-white/20 text-white flex items-center justify-center text-white text-xs font-bold">M</div>
               <div>
                 <p class="text-sm font-medium">get_event_statistics</p>
                 <p class="text-[10px] text-gray-500">Estatísticas de partida</p>
               </div>
             </div>
             <div class="flex items-center gap-3 p-2 rounded-lg bg-white/[0.03]">
-              <div class="w-8 h-8 rounded bg-gremio-blue/20 flex items-center justify-center text-gremio-blue text-xs font-bold">L</div>
+              <div class="w-8 h-8 rounded bg-white/20 text-white flex items-center justify-center text-white text-xs font-bold">L</div>
               <div>
                 <p class="text-sm font-medium">get_event_lineups</p>
                 <p class="text-[10px] text-gray-500">Escalações e formações</p>
@@ -655,22 +657,22 @@
       <div class="glass rounded-2xl p-6 sm:p-8">
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div class="text-center">
-            <div class="w-14 h-14 rounded-2xl bg-gremio-blue/10 border border-gremio-blue/20 flex items-center justify-center mx-auto mb-4">
-              <span class="text-2xl font-black text-gremio-blue">1</span>
+            <div class="w-14 h-14 rounded-2xl bg-white/10 text-white border border-white/20 flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl font-black text-white">1</span>
             </div>
             <h3 class="font-semibold mb-2">Instale a Skill</h3>
             <code class="text-xs text-gray-400 bg-white/5 px-3 py-1 rounded-full">pip install sports-skills</code>
           </div>
           <div class="text-center">
-            <div class="w-14 h-14 rounded-2xl bg-gremio-blue/10 border border-gremio-blue/20 flex items-center justify-center mx-auto mb-4">
-              <span class="text-2xl font-black text-gremio-blue">2</span>
+            <div class="w-14 h-14 rounded-2xl bg-white/10 text-white border border-white/20 flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl font-black text-white">2</span>
             </div>
             <h3 class="font-semibold mb-2">Busque os Dados</h3>
             <code class="text-xs text-gray-400 bg-white/5 px-3 py-1 rounded-full">sports-skills football get_*</code>
           </div>
           <div class="text-center">
-            <div class="w-14 h-14 rounded-2xl bg-gremio-blue/10 border border-gremio-blue/20 flex items-center justify-center mx-auto mb-4">
-              <span class="text-2xl font-black text-gremio-blue">3</span>
+            <div class="w-14 h-14 rounded-2xl bg-white/10 text-white border border-white/20 flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl font-black text-white">3</span>
             </div>
             <h3 class="font-semibold mb-2">Visualize</h3>
             <p class="text-xs text-gray-400">Dashboards, análises, relatórios — sem API keys</p>
@@ -679,11 +681,11 @@
 
         <div class="mt-8 p-4 rounded-xl bg-black/30 border border-white/5 overflow-x-auto">
           <pre class="text-xs text-gray-300 leading-relaxed"><code><span class="text-gray-600"># Dados reais — Serie A Brazil 2026</span>
-<span class="text-gremio-blue">$</span> sports-skills football search_team --query="Gremio"
-<span class="text-gremio-blue">$</span> sports-skills football get_season_standings --season_id="serie-a-brazil-2026"
-<span class="text-gremio-blue">$</span> sports-skills football get_team_schedule --team_id="6273" --competition_id="serie-a-brazil"
-<span class="text-gremio-blue">$</span> sports-skills football get_event_statistics --event_id="401841005"
-<span class="text-gremio-blue">$</span> sports-skills football get_event_lineups --event_id="401841005"</code></pre>
+<span class="text-white">$</span> sports-skills football search_team --query="Corinthians"
+<span class="text-white">$</span> sports-skills football get_season_standings --season_id="serie-a-brazil-2026"
+<span class="text-white">$</span> sports-skills football get_team_schedule --team_id="874" --competition_id="serie-a-brazil"
+<span class="text-white">$</span> sports-skills football get_event_statistics --event_id="401841005"
+<span class="text-white">$</span> sports-skills football get_event_lineups --event_id="401841005"</code></pre>
         </div>
       </div>
     </div>
@@ -698,7 +700,7 @@
           <img src="machina-logo-dark.svg" class="h-6 logo-light" alt="Machina">
           <span class="text-sm text-gray-400">
             Powered by <span class="text-white font-medium">Machina Sports</span> ×
-            <span class="text-gremio-blue font-medium">sports-skills</span>
+            <span class="text-white font-medium">sports-skills</span>
           </span>
         </div>
         <div class="flex items-center gap-4 text-xs text-gray-600">
@@ -715,68 +717,332 @@
   <script>
     // === DATA — Serie A Brazil 2026 (Rodada 4) — via sports-skills ===
     const standings = [
-      { pos: 1,  name: "Palmeiras",        id: "2029", pts: 10, j: 4, v: 3, e: 1, d: 0, gp: 12, gc: 5,  sg: 7,  zone: "libertadores" },
-      { pos: 2,  name: "São Paulo",         id: "2026", pts: 10, j: 4, v: 3, e: 1, d: 0, gp: 6,  gc: 2,  sg: 4,  zone: "libertadores" },
-      { pos: 3,  name: "Corinthians",       id: "874",  pts: 7,  j: 4, v: 2, e: 1, d: 1, gp: 5,  gc: 3,  sg: 2,  zone: "libertadores" },
-      { pos: 4,  name: "Bahia",             id: "9967", pts: 7,  j: 3, v: 2, e: 1, d: 0, gp: 4,  gc: 2,  sg: 2,  zone: "libertadores" },
-      { pos: 5,  name: "Fluminense",        id: "3445", pts: 7,  j: 4, v: 2, e: 1, d: 1, gp: 5,  gc: 4,  sg: 1,  zone: "libertadores" },
-      { pos: 6,  name: "Ath. Paranaense",   id: "3458", pts: 7,  j: 4, v: 2, e: 1, d: 1, gp: 4,  gc: 3,  sg: 1,  zone: "libertadores" },
-      { pos: 7,  name: "RB Bragantino",     id: "6079", pts: 7,  j: 4, v: 2, e: 1, d: 1, gp: 3,  gc: 3,  sg: 0,  zone: "sulamericana" },
-      { pos: 8,  name: "Grêmio",            id: "6273", pts: 6,  j: 4, v: 2, e: 0, d: 2, gp: 8,  gc: 8,  sg: 0,  zone: "sulamericana", highlight: true },
-      { pos: 9,  name: "Chapecoense",       id: "9318", pts: 5,  j: 3, v: 1, e: 2, d: 0, gp: 8,  gc: 6,  sg: 2,  zone: "sulamericana" },
-      { pos: 10, name: "Mirassol",          id: "9169", pts: 5,  j: 3, v: 1, e: 2, d: 0, gp: 6,  gc: 5,  sg: 1,  zone: "sulamericana" },
-      { pos: 11, name: "Flamengo",          id: "819",  pts: 4,  j: 3, v: 1, e: 1, d: 1, gp: 4,  gc: 4,  sg: 0,  zone: "sulamericana" },
-      { pos: 12, name: "Coritiba",          id: "3456", pts: 4,  j: 4, v: 1, e: 1, d: 2, gp: 5,  gc: 6,  sg: -1, zone: "sulamericana" },
-      { pos: 13, name: "Santos",            id: "2674", pts: 4,  j: 4, v: 1, e: 1, d: 2, gp: 6,  gc: 8,  sg: -2 },
-      { pos: 14, name: "Botafogo",          id: "6086", pts: 3,  j: 3, v: 1, e: 0, d: 2, gp: 7,  gc: 6,  sg: 1  },
-      { pos: 15, name: "Vitória",           id: "3457", pts: 3,  j: 3, v: 1, e: 0, d: 2, gp: 4,  gc: 7,  sg: -3 },
-      { pos: 16, name: "Remo",              id: "4936", pts: 3,  j: 4, v: 0, e: 3, d: 1, gp: 6,  gc: 8,  sg: -2 },
-      { pos: 17, name: "Atlético-MG",       id: "7632", pts: 2,  j: 4, v: 0, e: 2, d: 2, gp: 6,  gc: 8,  sg: -2, zone: "relegation" },
-      { pos: 18, name: "Internacional",     id: "1936", pts: 2,  j: 4, v: 0, e: 2, d: 2, gp: 3,  gc: 6,  sg: -3, zone: "relegation" },
-      { pos: 19, name: "Cruzeiro",          id: "2022", pts: 2,  j: 4, v: 0, e: 2, d: 2, gp: 4,  gc: 9,  sg: -5, zone: "relegation" },
-      { pos: 20, name: "Vasco da Gama",     id: "3454", pts: 1,  j: 4, v: 0, e: 1, d: 3, gp: 3,  gc: 6,  sg: -3, zone: "relegation" },
+
     ];
 
     const matches = [
-      { date: "2026-01-28", home: "Fluminense",  away: "Grêmio",      hs: 2, as: 1, hid: "3445", aid: "6273", result: "L", isHome: false },
-      { date: "2026-02-05", home: "Grêmio",      away: "Botafogo",    hs: 5, as: 3, hid: "6273", aid: "6086", result: "W", isHome: true  },
-      { date: "2026-02-12", home: "São Paulo",   away: "Grêmio",      hs: 2, as: 0, hid: "2026", aid: "6273", result: "L", isHome: false },
-      { date: "2026-02-26", home: "Grêmio",      away: "Atlético-MG", hs: 2, as: 1, hid: "6273", aid: "7632", result: "W", isHome: true  },
+      {"date":"2026-04-12","home":"Corinthians","away":"Palmeiras","hs":"0","as":"0","hid":"874","aid":"2029","result":"D","isHome":true},
+      {"date":"2026-04-05","home":"Corinthians","away":"Internacional","hs":"0","as":1,"hid":"874","aid":"1936","result":"L","isHome":true},
+      {"date":"2026-04-02","home":"Fluminense","away":"Corinthians","hs":3,"as":1,"hid":"3445","aid":"874","result":"L","isHome":false},
+      {"date":"2026-03-22","home":"Corinthians","away":"Flamengo","hs":1,"as":1,"hid":"874","aid":"819","result":"D","isHome":true},
+      {"date":"2026-03-20","home":"Chapecoense","away":"Corinthians","hs":"0","as":"0","hid":"9318","aid":"874","result":"D","isHome":false},
+      {"date":"2026-03-15","home":"Santos","away":"Corinthians","hs":1,"as":1,"hid":"2674","aid":"874","result":"D","isHome":false},
+      {"date":"2026-03-12","home":"Corinthians","away":"Coritiba","hs":"0","as":2,"hid":"874","aid":"3456","result":"L","isHome":true},
+      {"date":"2026-02-25","home":"Cruzeiro","away":"Corinthians","hs":1,"as":1,"hid":"2022","aid":"874","result":"D","isHome":false},
+      {"date":"2026-02-19","home":"Athletico-PR","away":"Corinthians","hs":"0","as":1,"hid":"3458","aid":"874","result":"W","isHome":false},
+      {"date":"2026-02-12","home":"Corinthians","away":"Bragantino","hs":2,"as":"0","hid":"874","aid":"6079","result":"W","isHome":true}
     ];
 
     const squad = {
-      goalkeepers: [
-        { name: "Weverton",         jersey: "1",  age: 38, nat: "Brazil"    },
-        { name: "Gabriel Grando",   jersey: "12", age: 26, nat: "Brazil"    },
-        { name: "Jeferson Forneck", jersey: "40", age: 22, nat: "Brazil"    },
+      "goalkeepers": [
+            {
+                  "name": "Hugo Souza",
+                  "jersey": "1",
+                  "age": 27,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Kauê Camargo",
+                  "jersey": "51",
+                  "age": 22,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Felipe Longo",
+                  "jersey": "40",
+                  "age": 21,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Matheus Corrêa",
+                  "jersey": "50",
+                  "age": 20,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Gustavo Milani",
+                  "jersey": "71",
+                  "age": 17,
+                  "nat": "Brazil"
+            }
       ],
-      defenders: [
-        { name: "Gustavo Martins",  jersey: "53", age: 24, nat: "Brazil"    },
-        { name: "Viery",            jersey: "44", age: 23, nat: "Brazil"    },
-        { name: "Marlon",           jersey: "23", age: 28, nat: "Brazil"    },
-        { name: "Wálter Kannemann", jersey: "4",  age: 35, nat: "Argentina" },
-        { name: "Fabián Balbuena",  jersey: "2",  age: 35, nat: "Paraguay"  },
-        { name: "Marcos Rocha",     jersey: "14", age: 37, nat: "Brazil"    },
-        { name: "Caio Paulista",    jersey: "38", age: 28, nat: "Brazil"    },
-        { name: "Cristian Pavón",   jersey: "7",  age: 31, nat: "Argentina" },
+      "defenders": [
+            {
+                  "name": "Gustavo Henrique",
+                  "jersey": "13",
+                  "age": 33,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Gabriel Paulista",
+                  "jersey": "3",
+                  "age": 35,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "André Ramalho",
+                  "jersey": "5",
+                  "age": 34,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Fabrizio Angileri",
+                  "jersey": "26",
+                  "age": 32,
+                  "nat": "Argentina"
+            },
+            {
+                  "name": "Mateuzinho",
+                  "jersey": "2",
+                  "age": 25,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Matheus Bidu",
+                  "jersey": "21",
+                  "age": 26,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Hugo",
+                  "jersey": "46",
+                  "age": 28,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Pedro Milans",
+                  "jersey": "20",
+                  "age": 24,
+                  "nat": "Uruguay"
+            },
+            {
+                  "name": "João Pedro",
+                  "jersey": "4",
+                  "age": 22,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Guilherme Pellegrin Almeida",
+                  "jersey": "62",
+                  "age": 19,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Jacaré",
+                  "jersey": "59",
+                  "age": 19,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Yago Veloso",
+                  "jersey": "84",
+                  "age": 19,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Iago Machado",
+                  "jersey": "55",
+                  "age": 17,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Caua Ribeiro",
+                  "jersey": "72",
+                  "age": 17,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Levi Dias",
+                  "jersey": "85",
+                  "age": 18,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "João Vitor",
+                  "jersey": "86",
+                  "age": 18,
+                  "nat": "Brazil"
+            }
       ],
-      midfielders: [
-        { name: "Erick Noriega",    jersey: "19", age: 25, nat: "Peru"      },
-        { name: "Juan Nardoni",     jersey: "5",  age: 24, nat: "Argentina" },
-        { name: "Gabriel Mec",      jersey: "37", age: 18, nat: "Brazil"    },
-        { name: "Dodi",             jersey: "17", age: 30, nat: "Brazil"    },
-        { name: "Tiaguinho",        jersey: "39", age: 24, nat: "Brazil"    },
-        { name: "Riquelme Freitas", jersey: "65", age: 22, nat: "Brazil"    },
-        { name: "André Henrique",   jersey: "77", age: 25, nat: "Brazil"    },
+      "midfielders": [
+            {
+                  "name": "André Carrillo",
+                  "jersey": "19",
+                  "age": 34,
+                  "nat": "Peru"
+            },
+            {
+                  "name": "Jesse Lingard",
+                  "jersey": "77",
+                  "age": 33,
+                  "nat": "England"
+            },
+            {
+                  "name": "Allan",
+                  "jersey": "29",
+                  "age": 29,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Raniele",
+                  "jersey": "14",
+                  "age": 29,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Charles",
+                  "jersey": "35",
+                  "age": 29,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Rodrigo Garro",
+                  "jersey": "8",
+                  "age": 28,
+                  "nat": "Argentina"
+            },
+            {
+                  "name": "Breno Bidon",
+                  "jersey": "7",
+                  "age": 21,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Luiz Gustavo",
+                  "jersey": "54",
+                  "age": 20,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Luiz Eduardo",
+                  "jersey": "63",
+                  "age": 18,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Dieguinho",
+                  "jersey": "61",
+                  "age": 18,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Vitinho",
+                  "jersey": "68",
+                  "age": 18,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "André",
+                  "jersey": "49",
+                  "age": 19,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Luiz Fabio",
+                  "jersey": "89",
+                  "age": 19,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Pedro Thomas",
+                  "jersey": "65",
+                  "age": 18,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Guilherme Caraguá",
+                  "jersey": "75",
+                  "age": 19,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Guilherme Pires",
+                  "jersey": "76",
+                  "age": 20,
+                  "nat": "Brazil"
+            }
       ],
-      forwards: [
-        { name: "Carlos Vinícius",  jersey: "95", age: 31, nat: "Brazil"    },
-        { name: "Francis Amuzu",    jersey: "9",  age: 27, nat: "Belgium"   },
-        { name: "José Enamorado",   jersey: "99", age: 25, nat: "Honduras"  },
-        { name: "João Pedro",       jersey: "18", age: 29, nat: "Brazil"    },
-        { name: "Roger",            jersey: "47", age: 24, nat: "Brazil"    },
-      ],
-    };
+      "forwards": [
+            {
+                  "name": "Zakaria Labyad",
+                  "jersey": "52",
+                  "age": 33,
+                  "nat": "Morocco"
+            },
+            {
+                  "name": "Memphis Depay",
+                  "jersey": "10",
+                  "age": 32,
+                  "nat": "Netherlands"
+            },
+            {
+                  "name": "Vitinho",
+                  "jersey": "11",
+                  "age": 32,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Pedro Raúl",
+                  "jersey": "18",
+                  "age": 29,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Yuri Alberto",
+                  "jersey": "9",
+                  "age": 25,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Kaio",
+                  "jersey": "37",
+                  "age": 22,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Kayke Ferrari",
+                  "jersey": "31",
+                  "age": 21,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Gui Negão",
+                  "jersey": "56",
+                  "age": 19,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Luiz Fernando",
+                  "jersey": "64",
+                  "age": 18,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Nícollas",
+                  "jersey": "67",
+                  "age": 17,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Nicolas Araújo",
+                  "jersey": "57",
+                  "age": 19,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Christian Santos",
+                  "jersey": "78",
+                  "age": 19,
+                  "nat": "Brazil"
+            },
+            {
+                  "name": "Kayque",
+                  "jersey": "79",
+                  "age": 16,
+                  "nat": "Brazil"
+            }
+      ]
+};
 
     // === RENDER FUNCTIONS ===
 
@@ -789,18 +1055,18 @@
       };
 
       standings.forEach(t => {
-        const isGremio = t.highlight;
+        const isCorinthians = t.highlight;
         const zoneClass = t.zone ? `border-l-2 ${zoneColors[t.zone]}` : 'border-l-2 border-l-transparent';
-        const rowClass = isGremio ? 'highlight-row' : '';
+        const rowClass = isCorinthians ? 'highlight-row' : '';
 
         const tr = document.createElement('tr');
         tr.className = `border-b border-white/[0.03] hover:bg-white/[0.02] transition-colors ${zoneClass} ${rowClass}`;
         tr.innerHTML = `
-          <td class="py-3 px-4 text-xs font-bold ${isGremio ? 'text-gremio-blue' : 'text-gray-500'}">${t.pos}</td>
+          <td class="py-3 px-4 text-xs font-bold ${isCorinthians ? 'text-white' : 'text-gray-500'}">${t.pos}</td>
           <td class="py-3 px-2">
             <div class="flex items-center gap-2">
               <img src="https://a.espncdn.com/i/teamlogos/soccer/500/${t.id}.png" class="w-6 h-6" alt="${t.name}" loading="lazy">
-              <span class="text-sm ${isGremio ? 'font-bold text-gremio-blue' : 'font-medium'}">${t.name}</span>
+              <span class="text-sm ${isCorinthians ? 'font-bold text-white' : 'font-medium'}">${t.name}</span>
             </div>
           </td>
           <td class="text-center py-3 px-2 text-xs text-gray-400">${t.j}</td>
@@ -810,7 +1076,7 @@
           <td class="text-center py-3 px-2 text-xs text-gray-400">${t.gp}</td>
           <td class="text-center py-3 px-2 text-xs text-gray-400">${t.gc}</td>
           <td class="text-center py-3 px-2 text-xs ${t.sg > 0 ? 'text-emerald-400' : t.sg < 0 ? 'text-red-400' : 'text-gray-400'}">${t.sg > 0 ? '+' : ''}${t.sg}</td>
-          <td class="text-center py-3 px-2 text-sm font-bold ${isGremio ? 'text-gremio-blue' : 'text-white'}">${t.pts}</td>
+          <td class="text-center py-3 px-2 text-sm font-bold ${isCorinthians ? 'text-white' : 'text-white'}">${t.pts}</td>
         `;
         tbody.appendChild(tr);
       });
@@ -835,13 +1101,13 @@
           <div class="flex items-center justify-between gap-2">
             <div class="flex items-center gap-2 flex-1 min-w-0">
               <img src="https://a.espncdn.com/i/teamlogos/soccer/500/${m.hid}.png" class="w-8 h-8 flex-shrink-0" alt="${m.home}" loading="lazy">
-              <span class="text-xs font-medium truncate ${m.hid === '6273' ? 'text-gremio-blue' : ''}">${m.home}</span>
+              <span class="text-xs font-medium truncate ${m.hid === '874' ? 'text-white' : ''}">${m.home}</span>
             </div>
             <div class="text-center px-3 flex-shrink-0">
               <span class="text-lg font-black">${m.hs} <span class="text-gray-600">×</span> ${m.as}</span>
             </div>
             <div class="flex items-center gap-2 flex-1 min-w-0 justify-end">
-              <span class="text-xs font-medium truncate text-right ${m.aid === '6273' ? 'text-gremio-blue' : ''}">${m.away}</span>
+              <span class="text-xs font-medium truncate text-right ${m.aid === '874' ? 'text-white' : ''}">${m.away}</span>
               <img src="https://a.espncdn.com/i/teamlogos/soccer/500/${m.aid}.png" class="w-8 h-8 flex-shrink-0" alt="${m.away}" loading="lazy">
             </div>
           </div>
@@ -884,12 +1150,12 @@
         container.innerHTML = `
           <div class="glass rounded-2xl p-5">
             <h3 class="text-sm font-semibold text-gray-400 mb-4 uppercase tracking-wider">
-              ${config.title} <span class="text-gremio-blue">(${players.length})</span>
+              ${config.title} <span class="text-white">(${players.length})</span>
             </h3>
             <div class="space-y-2">
               ${players.map(p => `
                 <div class="flex items-center gap-3 p-2 rounded-lg hover:bg-white/[0.03] transition-colors">
-                  <div class="w-8 h-8 rounded-full bg-gremio-blue/20 flex items-center justify-center text-xs font-bold text-gremio-blue flex-shrink-0">${p.jersey}</div>
+                  <div class="w-8 h-8 rounded-full bg-white/20 text-white flex items-center justify-center text-xs font-bold text-white flex-shrink-0">${p.jersey}</div>
                   <div class="flex-1 min-w-0">
                     <p class="text-sm font-medium truncate">${p.name}</p>
                     <p class="text-[10px] text-gray-500">${flagMap[p.nat] || ''} ${p.nat} • ${p.age} anos</p>
