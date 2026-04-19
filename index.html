@@ -200,19 +200,19 @@
         <!-- Season Stats Cards -->
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
           <div class="glass rounded-xl p-4 text-center glow min-w-[100px]">
-            <p class="text-3xl font-black text-white">3°</p>
+            <p class="text-3xl font-black text-white">17°</p>
             <p class="text-xs text-gray-400 mt-1">Posição</p>
           </div>
           <div class="glass rounded-xl p-4 text-center min-w-[100px]">
-            <p class="text-3xl font-black text-corinthians-red">7</p>
+            <p class="text-3xl font-black text-corinthians-red">12</p>
             <p class="text-xs text-gray-400 mt-1">Pontos</p>
           </div>
           <div class="glass rounded-xl p-4 text-center min-w-[100px]">
-            <p class="text-3xl font-black text-emerald-400">5</p>
+            <p class="text-3xl font-black text-emerald-400">8</p>
             <p class="text-xs text-gray-400 mt-1">Gols Pró</p>
           </div>
           <div class="glass rounded-xl p-4 text-center min-w-[100px]">
-            <p class="text-3xl font-black text-red-400">3</p>
+            <p class="text-3xl font-black text-red-400">11</p>
             <p class="text-xs text-gray-400 mt-1">Gols Contra</p>
           </div>
         </div>
@@ -221,7 +221,7 @@
       <!-- Quick Stats Bar -->
       <div class="mt-12 grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3">
         <div class="glass rounded-lg p-3 text-center">
-          <p class="text-lg font-bold">4</p>
+          <p class="text-lg font-bold">12</p>
           <p class="text-[10px] text-gray-500 uppercase tracking-wider">Jogos</p>
         </div>
         <div class="glass rounded-lg p-3 text-center">
@@ -229,27 +229,27 @@
           <p class="text-[10px] text-gray-500 uppercase tracking-wider">Vitórias</p>
         </div>
         <div class="glass rounded-lg p-3 text-center">
-          <p class="text-lg font-bold text-amber-400">1</p>
+          <p class="text-lg font-bold text-amber-400">6</p>
           <p class="text-[10px] text-gray-500 uppercase tracking-wider">Empates</p>
         </div>
         <div class="glass rounded-lg p-3 text-center">
-          <p class="text-lg font-bold text-red-400">1</p>
+          <p class="text-lg font-bold text-red-400">4</p>
           <p class="text-[10px] text-gray-500 uppercase tracking-wider">Derrotas</p>
         </div>
         <div class="glass rounded-lg p-3 text-center">
-          <p class="text-lg font-bold">1.25</p>
+          <p class="text-lg font-bold">0.67</p>
           <p class="text-[10px] text-gray-500 uppercase tracking-wider">Gols/Jogo</p>
         </div>
         <div class="glass rounded-lg p-3 text-center">
-          <p class="text-lg font-bold">0.75</p>
+          <p class="text-lg font-bold">0.92</p>
           <p class="text-[10px] text-gray-500 uppercase tracking-wider">Gols Sofr.</p>
         </div>
         <div class="glass rounded-lg p-3 text-center">
-          <p class="text-lg font-bold text-emerald-400">+2</p>
+          <p class="text-lg font-bold text-red-400">-3</p>
           <p class="text-[10px] text-gray-500 uppercase tracking-wider">Saldo</p>
         </div>
         <div class="glass rounded-lg p-3 text-center">
-          <p class="text-lg font-bold text-amber-400">58.3%</p>
+          <p class="text-lg font-bold text-amber-400">33.3%</p>
           <p class="text-[10px] text-gray-500 uppercase tracking-wider">Aproveit.</p>
         </div>
       </div>
@@ -322,10 +322,10 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <h2 class="section-title text-2xl font-bold mb-8">Match Center</h2>
 
-      <!-- Featured Match: Timão vs. Palmeiras — Derby Paulista — Rodada 4 -->
+      <!-- Featured Match: Corinthians 0-0 Palmeiras — Derby Paulista -->
       <div class="glass rounded-2xl p-6 sm:p-8 glow mb-8">
         <div class="text-center mb-6">
-          <span class="text-xs text-gray-500 uppercase tracking-wider">Serie A Brazil — Rodada 4 • 26/02/2026 • Neo Química Arena</span>
+          <span class="text-xs text-gray-500 uppercase tracking-wider">Serie A Brazil 2026 • 12/04/2026 • Neo Química Arena</span>
           <div class="mt-2">
             <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-corinthians-red/10 border border-corinthians-red/20 text-xs font-semibold text-corinthians-red">
               DERBY PAULISTA
@@ -343,11 +343,11 @@
           <!-- Score -->
           <div class="text-center">
             <div class="flex items-center gap-3">
-              <span class="text-4xl sm:text-6xl font-black">2</span>
+              <span class="text-4xl sm:text-6xl font-black">0</span>
               <span class="text-2xl sm:text-3xl text-gray-600 font-light">×</span>
-              <span class="text-4xl sm:text-6xl font-black">1</span>
+              <span class="text-4xl sm:text-6xl font-black">0</span>
             </div>
-            <span class="text-xs text-emerald-400 font-medium mt-2 inline-block">VITÓRIA DO TIMÃO</span>
+            <span class="text-xs text-amber-400 font-medium mt-2 inline-block">EMPATE COM 10 HOMENS</span>
           </div>
           <!-- Away -->
           <div class="text-center flex-1">
@@ -357,77 +357,97 @@
           </div>
         </div>
 
-        <!-- Match Stats Comparison -->
+        <!-- Match Stats Comparison (real via get_event_statistics) -->
         <div class="grid grid-cols-1 gap-3 max-w-2xl mx-auto">
           <div class="flex items-center gap-3">
-            <span class="text-sm font-bold w-12 text-right">54.8%</span>
+            <span class="text-sm font-bold w-12 text-right">32.1%</span>
             <div class="flex-1 flex h-2 rounded-full overflow-hidden bg-gray-800">
-              <div class="bg-corinthians-red rounded-l-full" style="width: 54.8%"></div>
-              <div class="bg-emerald-700 rounded-r-full" style="width: 45.2%"></div>
+              <div class="bg-corinthians-red rounded-l-full" style="width: 32.1%"></div>
+              <div class="bg-emerald-700 rounded-r-full" style="width: 67.9%"></div>
             </div>
-            <span class="text-sm font-bold w-12">45.2%</span>
+            <span class="text-sm font-bold w-12">67.9%</span>
           </div>
           <p class="text-center text-[10px] text-gray-500 uppercase tracking-widest -mt-1 mb-2">Posse de Bola</p>
 
           <div class="flex items-center gap-3">
-            <span class="text-sm font-bold w-12 text-right">6</span>
+            <span class="text-sm font-bold w-12 text-right">4</span>
             <div class="flex-1 flex h-2 rounded-full overflow-hidden bg-gray-800">
-              <div class="bg-corinthians-red rounded-l-full" style="width: 66.7%"></div>
-              <div class="bg-emerald-700 rounded-r-full" style="width: 33.3%"></div>
+              <div class="bg-corinthians-red rounded-l-full" style="width: 50%"></div>
+              <div class="bg-emerald-700 rounded-r-full" style="width: 50%"></div>
             </div>
-            <span class="text-sm font-bold w-12">3</span>
+            <span class="text-sm font-bold w-12">4</span>
           </div>
           <p class="text-center text-[10px] text-gray-500 uppercase tracking-widest -mt-1 mb-2">Chutes no Gol</p>
 
           <div class="flex items-center gap-3">
-            <span class="text-sm font-bold w-12 text-right">7</span>
+            <span class="text-sm font-bold w-12 text-right">2</span>
             <div class="flex-1 flex h-2 rounded-full overflow-hidden bg-gray-800">
-              <div class="bg-corinthians-red rounded-l-full" style="width: 63.6%"></div>
-              <div class="bg-emerald-700 rounded-r-full" style="width: 36.4%"></div>
+              <div class="bg-corinthians-red rounded-l-full" style="width: 22.2%"></div>
+              <div class="bg-emerald-700 rounded-r-full" style="width: 77.8%"></div>
             </div>
-            <span class="text-sm font-bold w-12">4</span>
+            <span class="text-sm font-bold w-12">7</span>
           </div>
           <p class="text-center text-[10px] text-gray-500 uppercase tracking-widest -mt-1 mb-2">Escanteios</p>
 
           <div class="flex items-center gap-3">
-            <span class="text-sm font-bold w-12 text-right">462</span>
+            <span class="text-sm font-bold w-12 text-right">215</span>
             <div class="flex-1 flex h-2 rounded-full overflow-hidden bg-gray-800">
-              <div class="bg-corinthians-red rounded-l-full" style="width: 55.7%"></div>
-              <div class="bg-emerald-700 rounded-r-full" style="width: 44.3%"></div>
+              <div class="bg-corinthians-red rounded-l-full" style="width: 32.7%"></div>
+              <div class="bg-emerald-700 rounded-r-full" style="width: 67.3%"></div>
             </div>
-            <span class="text-sm font-bold w-12">368</span>
+            <span class="text-sm font-bold w-12">443</span>
           </div>
           <p class="text-center text-[10px] text-gray-500 uppercase tracking-widest -mt-1 mb-2">Passes</p>
 
           <div class="flex items-center gap-3">
-            <span class="text-sm font-bold w-12 text-right">12</span>
+            <span class="text-sm font-bold w-12 text-right">17</span>
             <div class="flex-1 flex h-2 rounded-full overflow-hidden bg-gray-800">
-              <div class="bg-corinthians-red rounded-l-full" style="width: 48%"></div>
-              <div class="bg-emerald-700 rounded-r-full" style="width: 52%"></div>
+              <div class="bg-corinthians-red rounded-l-full" style="width: 51.5%"></div>
+              <div class="bg-emerald-700 rounded-r-full" style="width: 48.5%"></div>
             </div>
-            <span class="text-sm font-bold w-12">13</span>
+            <span class="text-sm font-bold w-12">16</span>
           </div>
           <p class="text-center text-[10px] text-gray-500 uppercase tracking-widest -mt-1 mb-2">Faltas</p>
         </div>
 
-        <!-- Disciplinar -->
+        <!-- Timeline (via get_event_timeline) -->
         <div class="mt-8 pt-6 border-t border-white/5">
-          <h3 class="text-sm font-semibold text-gray-400 mb-4 text-center uppercase tracking-wider">Disciplinar</h3>
+          <h3 class="text-sm font-semibold text-gray-400 mb-4 text-center uppercase tracking-wider">Timeline — Momentos Chave</h3>
           <div class="max-w-2xl mx-auto space-y-3">
             <div class="flex items-center gap-3">
-              <span class="text-xs text-gray-500 w-10 text-right">COR</span>
-              <div class="timeline-dot bg-yellow-500 border-yellow-400"></div>
-              <span class="text-sm"><span class="font-semibold text-yellow-400">3 AMARELOS</span> — Corinthians</span>
-            </div>
-            <div class="flex items-center gap-3">
-              <span class="text-xs text-gray-500 w-10 text-right">PAL</span>
+              <span class="text-xs text-gray-500 w-10 text-right font-mono">35'</span>
               <div class="timeline-dot bg-red-600 border-red-500"></div>
-              <span class="text-sm"><span class="font-semibold text-red-400">EXPULSÃO</span> — Palmeiras <span class="text-gray-500">(1 cartão vermelho)</span></span>
+              <span class="text-sm"><span class="font-semibold text-red-400">EXPULSÃO</span> — André <span class="text-gray-500">(Corinthians) fica com 10</span></span>
             </div>
             <div class="flex items-center gap-3">
+              <span class="text-xs text-gray-500 w-10 text-right font-mono">44'</span>
+              <div class="timeline-dot bg-yellow-500 border-yellow-400"></div>
+              <span class="text-sm"><span class="font-semibold text-yellow-400">AMARELO</span> — Mateuzinho <span class="text-gray-500">(Corinthians)</span></span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-xs text-gray-500 w-10 text-right font-mono">71'</span>
+              <div class="timeline-dot bg-red-600 border-red-500"></div>
+              <span class="text-sm"><span class="font-semibold text-red-400">EXPULSÃO</span> — Mateuzinho <span class="text-gray-500">(2° amarelo, COR com 9)</span></span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-xs text-gray-500 w-10 text-right font-mono">73'</span>
+              <div class="timeline-dot bg-corinthians-red border-corinthians-light"></div>
+              <span class="text-sm"><span class="font-semibold text-corinthians-red">SUB</span> — André Carrillo ↔ Rodrigo Garro</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-xs text-gray-500 w-10 text-right font-mono">83'</span>
+              <div class="timeline-dot bg-corinthians-red border-corinthians-light"></div>
+              <span class="text-sm"><span class="font-semibold text-corinthians-red">SUB</span> — Jesse Lingard ↔ Kayke Ferrari</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-xs text-gray-500 w-10 text-right font-mono">90'</span>
+              <div class="timeline-dot bg-yellow-500 border-yellow-400"></div>
+              <span class="text-sm"><span class="font-semibold text-yellow-400">AMARELO</span> — Raniele <span class="text-gray-500">(Corinthians)</span></span>
+            </div>
+            <div class="flex items-center gap-3 pt-2 border-t border-white/5">
               <span class="text-xs text-gray-500 w-10 text-right">COR</span>
               <div class="timeline-dot bg-corinthians-red border-corinthians-light"></div>
-              <span class="text-sm"><span class="font-semibold text-corinthians-red">4 DEFESAS</span> — Hugo Souza <span class="text-gray-500">(Goleiro)</span></span>
+              <span class="text-sm"><span class="font-semibold text-corinthians-red">5 DEFESAS</span> — Hugo Souza <span class="text-gray-500">(Goleiro — heroico com 9)</span></span>
             </div>
             <div class="flex items-center gap-3">
               <span class="text-xs text-gray-500 w-10 text-right">PAL</span>
@@ -440,7 +460,7 @@
 
       <!-- Formation -->
       <div class="glass rounded-2xl p-6 sm:p-8">
-        <h3 class="text-lg font-bold mb-6 text-center">Escalação — 4-2-3-1 <span class="text-sm font-normal text-gray-500">vs Palmeiras</span></h3>
+        <h3 class="text-lg font-bold mb-6 text-center">Escalação — 4-4-2 <span class="text-sm font-normal text-gray-500">vs Palmeiras (XI titular via get_event_lineups)</span></h3>
         <div class="pitch max-w-lg mx-auto p-6 relative" style="min-height: 500px;">
           <!-- Pitch markings -->
           <div class="absolute inset-x-6 top-1/2 h-px bg-white/20"></div>
@@ -448,52 +468,51 @@
           <div class="absolute inset-x-6 top-0 h-20 border-b border-x border-white/15 mx-16 sm:mx-24"></div>
           <div class="absolute inset-x-6 bottom-0 h-20 border-t border-x border-white/15 mx-16 sm:mx-24"></div>
 
-          <!-- GK -->
+          <!-- GK: Hugo Souza #1 -->
           <div class="absolute bottom-4 left-1/2 -translate-x-1/2 text-center">
             <div class="w-10 h-10 rounded-full bg-corinthians-red/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">1</div>
             <p class="text-[9px] mt-1 text-white/80 font-medium">Hugo Souza</p>
           </div>
-          <!-- Defenders (4): LB Hugo | CB Félix Torres | CB Cacá | RB Matheuzinho -->
+          <!-- Defenders (4): LB Matheus Bidu #21 | CB Gustavo Henrique #13 | CB Gabriel Paulista #3 | RB Mateuzinho #2 -->
           <div class="absolute bottom-[100px] left-[8%] text-center">
-            <div class="w-10 h-10 rounded-full bg-corinthians-red/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">6</div>
-            <p class="text-[9px] mt-1 text-white/80 font-medium">Hugo</p>
+            <div class="w-10 h-10 rounded-full bg-corinthians-red/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">21</div>
+            <p class="text-[9px] mt-1 text-white/80 font-medium">M. Bidu</p>
           </div>
           <div class="absolute bottom-[100px] left-[30%] text-center">
-            <div class="w-10 h-10 rounded-full bg-corinthians-red/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">3</div>
-            <p class="text-[9px] mt-1 text-white/80 font-medium">Félix Torres</p>
+            <div class="w-10 h-10 rounded-full bg-corinthians-red/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">13</div>
+            <p class="text-[9px] mt-1 text-white/80 font-medium">G. Henrique</p>
           </div>
           <div class="absolute bottom-[100px] right-[30%] text-center">
-            <div class="w-10 h-10 rounded-full bg-corinthians-red/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">26</div>
-            <p class="text-[9px] mt-1 text-white/80 font-medium">Cacá</p>
+            <div class="w-10 h-10 rounded-full bg-corinthians-red/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">3</div>
+            <p class="text-[9px] mt-1 text-white/80 font-medium">G. Paulista</p>
           </div>
           <div class="absolute bottom-[100px] right-[8%] text-center">
             <div class="w-10 h-10 rounded-full bg-corinthians-red/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">2</div>
-            <p class="text-[9px] mt-1 text-white/80 font-medium">Matheuzinho</p>
+            <p class="text-[9px] mt-1 text-white/80 font-medium">Mateuzinho</p>
           </div>
-          <!-- Double Pivot (2): Raniele | Martínez -->
-          <div class="absolute bottom-[195px] left-[28%] text-center">
-            <div class="w-10 h-10 rounded-full bg-corinthians-red/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">8</div>
+          <!-- Midfielders (4): LM Kayke Ferrari #31 | CM Raniele #14 | CM André #49 | RM Breno Bidon #7 -->
+          <div class="absolute bottom-[195px] left-[8%] text-center">
+            <div class="w-10 h-10 rounded-full bg-corinthians-red/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">31</div>
+            <p class="text-[9px] mt-1 text-white/80 font-medium">Kayke F.</p>
+          </div>
+          <div class="absolute bottom-[195px] left-[30%] text-center">
+            <div class="w-10 h-10 rounded-full bg-corinthians-red/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">14</div>
             <p class="text-[9px] mt-1 text-white/80 font-medium">Raniele</p>
           </div>
-          <div class="absolute bottom-[195px] right-[28%] text-center">
-            <div class="w-10 h-10 rounded-full bg-corinthians-red/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">5</div>
-            <p class="text-[9px] mt-1 text-white/80 font-medium">Martínez</p>
+          <div class="absolute bottom-[195px] right-[30%] text-center">
+            <div class="w-10 h-10 rounded-full bg-corinthians-red/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">49</div>
+            <p class="text-[9px] mt-1 text-white/80 font-medium">André</p>
           </div>
-          <!-- Attacking Mid (3): LM Memphis | CAM Garro | RM Romero -->
-          <div class="absolute top-[145px] left-[8%] text-center">
-            <div class="w-10 h-10 rounded-full bg-corinthians-red/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">10</div>
-            <p class="text-[9px] mt-1 text-white/80 font-medium">Memphis</p>
+          <div class="absolute bottom-[195px] right-[8%] text-center">
+            <div class="w-10 h-10 rounded-full bg-corinthians-red/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">7</div>
+            <p class="text-[9px] mt-1 text-white/80 font-medium">B. Bidon</p>
           </div>
-          <div class="absolute top-[145px] left-1/2 -translate-x-1/2 text-center">
-            <div class="w-10 h-10 rounded-full bg-corinthians-red/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">77</div>
-            <p class="text-[9px] mt-1 text-white/80 font-medium">Garro</p>
+          <!-- Forwards (2): Rodrigo Garro #8 | Yuri Alberto #9 -->
+          <div class="absolute top-[45px] left-[28%] text-center">
+            <div class="w-10 h-10 rounded-full bg-corinthians-red/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">8</div>
+            <p class="text-[9px] mt-1 text-white/80 font-medium">R. Garro</p>
           </div>
-          <div class="absolute top-[145px] right-[8%] text-center">
-            <div class="w-10 h-10 rounded-full bg-corinthians-red/80 border-2 border-white/60 flex items-center justify-center text-xs font-bold mx-auto">11</div>
-            <p class="text-[9px] mt-1 text-white/80 font-medium">Romero</p>
-          </div>
-          <!-- ST -->
-          <div class="absolute top-[45px] left-1/2 -translate-x-1/2 text-center">
+          <div class="absolute top-[45px] right-[28%] text-center">
             <div class="w-10 h-10 rounded-full bg-corinthians-red border-2 border-white flex items-center justify-center text-xs font-bold mx-auto shadow-lg shadow-corinthians-red/40">9</div>
             <p class="text-[9px] mt-1 text-white font-bold">Yuri Alberto</p>
           </div>
@@ -509,7 +528,7 @@
 
       <div class="glass rounded-2xl p-6 sm:p-8">
         <div class="text-center mb-4">
-          <span class="text-xs text-gray-500 uppercase tracking-wider">Serie A Brazil — Rodada 8 • 11/04/2026</span>
+          <span class="text-xs text-gray-500 uppercase tracking-wider">Serie A Brazil 2026 • 10/05/2026 • 21:30 (Brasília)</span>
           <div class="mt-2">
             <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-corinthians-red/10 border border-corinthians-red/20 text-xs font-semibold text-corinthians-red">
               PRÓXIMO CLÁSSICO
@@ -519,8 +538,8 @@
 
         <div class="flex items-center justify-center gap-6 sm:gap-12 mb-6">
           <div class="text-center flex-1">
-            <img src="https://a.espncdn.com/i/teamlogos/soccer/500/2026.png" alt="São Paulo" class="w-16 h-16 mx-auto mb-2">
-            <p class="font-bold">São Paulo</p>
+            <img src="https://a.espncdn.com/i/teamlogos/soccer/500/874.png" alt="Corinthians" class="w-16 h-16 mx-auto mb-2">
+            <p class="font-bold">Corinthians</p>
             <p class="text-[10px] text-gray-500">MANDANTE</p>
           </div>
           <div class="text-center">
@@ -529,17 +548,17 @@
               <span class="text-2xl text-gray-600 font-light">×</span>
               <span class="text-5xl font-black text-gray-600">?</span>
             </div>
-            <p class="text-xs text-gray-500 mt-2">11 abr • MorumBIS</p>
+            <p class="text-xs text-gray-500 mt-2">10 mai • Neo Química Arena</p>
           </div>
           <div class="text-center flex-1">
-            <img src="https://a.espncdn.com/i/teamlogos/soccer/500/874.png" alt="Corinthians" class="w-16 h-16 mx-auto mb-2">
-            <p class="font-bold">Corinthians</p>
+            <img src="https://a.espncdn.com/i/teamlogos/soccer/500/2026.png" alt="São Paulo" class="w-16 h-16 mx-auto mb-2">
+            <p class="font-bold">São Paulo</p>
             <p class="text-[10px] text-gray-500">VISITANTE</p>
           </div>
         </div>
 
         <div class="pt-4 border-t border-white/5 text-center">
-          <p class="text-xs text-gray-500">São Paulo (2°, 10pts) enfrenta Corinthians (3°, 7pts). <span class="text-corinthians-red font-medium">Majestoso</span> no Campeonato Brasileiro 2026 promete casa cheia.</p>
+          <p class="text-xs text-gray-500">Corinthians (17°, 12pts) recebe São Paulo (4°, 20pts) em Itaquera. <span class="text-corinthians-red font-medium">Majestoso</span> da Rodada 13 do Campeonato Brasileiro 2026 é chance de ouro pro Timão reagir.</p>
         </div>
       </div>
     </div>
@@ -557,24 +576,24 @@
           <div class="space-y-4">
             <div>
               <div class="flex justify-between text-sm mb-1">
-                <span>Vitórias em Casa</span>
-                <span class="font-bold text-emerald-400">2</span>
+                <span>Em Casa (6j)</span>
+                <span class="font-bold text-emerald-400">1V 2E 3D</span>
               </div>
               <div class="h-2 bg-gray-800 rounded-full">
-                <div class="stat-bar h-full" style="width: 100%"></div>
+                <div class="stat-bar h-full" style="width: 27.8%"></div>
               </div>
             </div>
             <div>
               <div class="flex justify-between text-sm mb-1">
-                <span>Vitórias Fora</span>
-                <span class="font-bold text-red-400">0</span>
+                <span>Fora (6j)</span>
+                <span class="font-bold text-amber-400">1V 4E 1L</span>
               </div>
               <div class="h-2 bg-gray-800 rounded-full">
-                <div class="stat-bar h-full" style="width: 2px"></div>
+                <div class="stat-bar h-full" style="width: 38.9%"></div>
               </div>
             </div>
             <div class="pt-2 border-t border-white/5">
-              <p class="text-xs text-gray-500">O Timão venceu <span class="text-white font-semibold">100%</span> em casa (2V 0E 0D). Fora, somou 1 empate contra o São Paulo e perdeu para o Fluminense.</p>
+              <p class="text-xs text-gray-500">Curiosamente, o Timão rendeu <span class="text-white font-semibold">mais fora de casa</span> (7pts/18) do que em Itaquera (5pts/18). Derrotas pesadas: Bahia, Coritiba e Internacional em casa.</p>
             </div>
           </div>
         </div>
@@ -585,25 +604,25 @@
           <div class="flex items-end justify-center gap-1 h-32">
             <div class="flex flex-col items-center gap-1 flex-1">
               <span class="text-xs text-gray-500">V</span>
-              <div class="w-full bg-emerald-500/30 rounded-t" style="height: 80px">
+              <div class="w-full bg-emerald-500/30 rounded-t" style="height: 40px">
                 <div class="w-full h-full flex items-center justify-center text-xs font-bold text-emerald-400">2</div>
               </div>
             </div>
             <div class="flex flex-col items-center gap-1 flex-1">
               <span class="text-xs text-gray-500">E</span>
-              <div class="w-full bg-amber-500/30 rounded-t" style="height: 40px">
-                <div class="w-full h-full flex items-center justify-center text-xs font-bold text-amber-400">1</div>
+              <div class="w-full bg-amber-500/30 rounded-t" style="height: 110px">
+                <div class="w-full h-full flex items-center justify-center text-xs font-bold text-amber-400">6</div>
               </div>
             </div>
             <div class="flex flex-col items-center gap-1 flex-1">
               <span class="text-xs text-gray-500">D</span>
-              <div class="w-full bg-red-500/30 rounded-t" style="height: 40px">
-                <div class="w-full h-full flex items-center justify-center text-xs font-bold text-red-400">1</div>
+              <div class="w-full bg-red-500/30 rounded-t" style="height: 75px">
+                <div class="w-full h-full flex items-center justify-center text-xs font-bold text-red-400">4</div>
               </div>
             </div>
           </div>
           <div class="pt-3 border-t border-white/5 mt-3">
-            <p class="text-xs text-gray-500">58.3% de aproveitamento em <span class="text-white font-semibold">4 rodadas</span> — 2V 1E 1D, saldo +2.</p>
+            <p class="text-xs text-gray-500">33.3% de aproveitamento em <span class="text-white font-semibold">12 rodadas</span> — 2V 6E 4D, saldo -3. <span class="text-amber-400">50% dos jogos terminam empatados.</span></p>
           </div>
         </div>
 
@@ -683,12 +702,15 @@
         </div>
 
         <div class="mt-8 p-4 rounded-xl bg-black/30 border border-white/5 overflow-x-auto">
-          <pre class="text-xs text-gray-300 leading-relaxed"><code><span class="text-gray-600"># Dados reais — Serie A Brazil 2026</span>
-<span class="text-corinthians-red">$</span> sports-skills football search_team --query="Corinthians"
+          <pre class="text-xs text-gray-300 leading-relaxed"><code><span class="text-gray-600"># Dados reais — Serie A Brazil 2026 (12 rodadas disputadas)</span>
+<span class="text-corinthians-red">$</span> sports-skills football search_team --query="Corinthians"      <span class="text-gray-600"># → team_id=874</span>
+<span class="text-corinthians-red">$</span> sports-skills football get_current_season --competition_id="serie-a-brazil"
 <span class="text-corinthians-red">$</span> sports-skills football get_season_standings --season_id="serie-a-brazil-2026"
 <span class="text-corinthians-red">$</span> sports-skills football get_team_schedule --team_id="874" --competition_id="serie-a-brazil"
-<span class="text-corinthians-red">$</span> sports-skills football get_event_statistics --event_id="401841105"
-<span class="text-corinthians-red">$</span> sports-skills football get_event_lineups --event_id="401841105"</code></pre>
+<span class="text-corinthians-red">$</span> sports-skills football get_team_profile --team_id="874"       <span class="text-gray-600"># elenco completo</span>
+<span class="text-corinthians-red">$</span> sports-skills football get_event_statistics --event_id="401841069"  <span class="text-gray-600"># COR 0-0 PAL</span>
+<span class="text-corinthians-red">$</span> sports-skills football get_event_timeline   --event_id="401841069"
+<span class="text-corinthians-red">$</span> sports-skills football get_event_lineups    --event_id="401841069"</code></pre>
         </div>
       </div>
     </div>
@@ -718,72 +740,87 @@
   </footer>
 
   <script>
-    // === DATA — Serie A Brazil 2026 (Rodada 4) — via sports-skills ===
+    // === DATA — Serie A Brazil 2026 — LIVE via sports-skills football-data ===
+    // Fetched with: get_season_standings, get_team_schedule, get_team_profile
     const standings = [
-      { pos: 1,  name: "Palmeiras",        id: "2029", pts: 10, j: 4, v: 3, e: 1, d: 0, gp: 12, gc: 5,  sg: 7,  zone: "libertadores" },
-      { pos: 2,  name: "São Paulo",         id: "2026", pts: 10, j: 4, v: 3, e: 1, d: 0, gp: 6,  gc: 2,  sg: 4,  zone: "libertadores" },
-      { pos: 3,  name: "Corinthians",       id: "874",  pts: 7,  j: 4, v: 2, e: 1, d: 1, gp: 5,  gc: 3,  sg: 2,  zone: "libertadores", highlight: true },
-      { pos: 4,  name: "Bahia",             id: "9967", pts: 7,  j: 3, v: 2, e: 1, d: 0, gp: 4,  gc: 2,  sg: 2,  zone: "libertadores" },
-      { pos: 5,  name: "Fluminense",        id: "3445", pts: 7,  j: 4, v: 2, e: 1, d: 1, gp: 5,  gc: 4,  sg: 1,  zone: "libertadores" },
-      { pos: 6,  name: "Ath. Paranaense",   id: "3458", pts: 7,  j: 4, v: 2, e: 1, d: 1, gp: 4,  gc: 3,  sg: 1,  zone: "libertadores" },
-      { pos: 7,  name: "RB Bragantino",     id: "6079", pts: 7,  j: 4, v: 2, e: 1, d: 1, gp: 3,  gc: 3,  sg: 0,  zone: "sulamericana" },
-      { pos: 8,  name: "Grêmio",            id: "6273", pts: 6,  j: 4, v: 2, e: 0, d: 2, gp: 8,  gc: 8,  sg: 0,  zone: "sulamericana" },
-      { pos: 9,  name: "Chapecoense",       id: "9318", pts: 5,  j: 3, v: 1, e: 2, d: 0, gp: 8,  gc: 6,  sg: 2,  zone: "sulamericana" },
-      { pos: 10, name: "Mirassol",          id: "9169", pts: 5,  j: 3, v: 1, e: 2, d: 0, gp: 6,  gc: 5,  sg: 1,  zone: "sulamericana" },
-      { pos: 11, name: "Flamengo",          id: "819",  pts: 4,  j: 3, v: 1, e: 1, d: 1, gp: 4,  gc: 4,  sg: 0,  zone: "sulamericana" },
-      { pos: 12, name: "Coritiba",          id: "3456", pts: 4,  j: 4, v: 1, e: 1, d: 2, gp: 5,  gc: 6,  sg: -1, zone: "sulamericana" },
-      { pos: 13, name: "Santos",            id: "2674", pts: 4,  j: 4, v: 1, e: 1, d: 2, gp: 6,  gc: 8,  sg: -2 },
-      { pos: 14, name: "Botafogo",          id: "6086", pts: 3,  j: 3, v: 1, e: 0, d: 2, gp: 7,  gc: 6,  sg: 1  },
-      { pos: 15, name: "Vitória",           id: "3457", pts: 3,  j: 3, v: 1, e: 0, d: 2, gp: 4,  gc: 7,  sg: -3 },
-      { pos: 16, name: "Remo",              id: "4936", pts: 3,  j: 4, v: 0, e: 3, d: 1, gp: 6,  gc: 8,  sg: -2 },
-      { pos: 17, name: "Atlético-MG",       id: "7632", pts: 2,  j: 4, v: 0, e: 2, d: 2, gp: 6,  gc: 8,  sg: -2, zone: "relegation" },
-      { pos: 18, name: "Internacional",     id: "1936", pts: 2,  j: 4, v: 0, e: 2, d: 2, gp: 3,  gc: 6,  sg: -3, zone: "relegation" },
-      { pos: 19, name: "Cruzeiro",          id: "2022", pts: 2,  j: 4, v: 0, e: 2, d: 2, gp: 4,  gc: 9,  sg: -5, zone: "relegation" },
-      { pos: 20, name: "Vasco da Gama",     id: "3454", pts: 1,  j: 4, v: 0, e: 1, d: 3, gp: 3,  gc: 6,  sg: -3, zone: "relegation" },
+      { pos:  1, name: "Palmeiras", id: "2029", pts: 26, j: 11, v: 8, e: 2, d: 1, gp: 21, gc: 10, sg: +11, zone: "libertadores" },
+      { pos:  2, name: "Flamengo", id: "819", pts: 20, j: 10, v: 6, e: 2, d: 2, gp: 18, gc: 10, sg: +8, zone: "libertadores" },
+      { pos:  3, name: "Fluminense", id: "3445", pts: 20, j: 11, v: 6, e: 2, d: 3, gp: 18, gc: 13, sg: +5, zone: "libertadores" },
+      { pos:  4, name: "São Paulo", id: "2026", pts: 20, j: 12, v: 6, e: 2, d: 4, gp: 16, gc: 11, sg: +5, zone: "libertadores" },
+      { pos:  5, name: "Bahia", id: "9967", pts: 20, j: 10, v: 6, e: 2, d: 2, gp: 15, gc: 10, sg: +5, zone: "sulamericana" },
+      { pos:  6, name: "Athletico Paranaense", id: "3458", pts: 19, j: 11, v: 6, e: 1, d: 4, gp: 17, gc: 13, sg: +4, zone: "sulamericana" },
+      { pos:  7, name: "Botafogo", id: "6086", pts: 16, j: 11, v: 5, e: 1, d: 5, gp: 22, gc: 22, sg: +0, zone: "sulamericana" },
+      { pos:  8, name: "Coritiba", id: "3456", pts: 16, j: 11, v: 4, e: 4, d: 3, gp: 13, gc: 12, sg: +1, zone: "sulamericana" },
+      { pos:  9, name: "Vasco da Gama", id: "3454", pts: 16, j: 12, v: 4, e: 4, d: 4, gp: 18, gc: 18, sg: +0, zone: "sulamericana" },
+      { pos: 10, name: "Vitória", id: "3457", pts: 15, j: 11, v: 4, e: 3, d: 4, gp: 11, gc: 14, sg: -3, zone: "sulamericana" },
+      { pos: 11, name: "Atlético-MG", id: "7632", pts: 14, j: 11, v: 4, e: 2, d: 5, gp: 14, gc: 13, sg: +1, zone: "sulamericana" },
+      { pos: 12, name: "Red Bull Bragantino", id: "6079", pts: 14, j: 11, v: 4, e: 2, d: 5, gp: 11, gc: 12, sg: -1, zone: "sulamericana" },
+      { pos: 13, name: "Santos", id: "2674", pts: 13, j: 11, v: 3, e: 4, d: 4, gp: 14, gc: 16, sg: -2 },
+      { pos: 14, name: "Grêmio", id: "6273", pts: 13, j: 12, v: 3, e: 4, d: 5, gp: 14, gc: 16, sg: -2 },
+      { pos: 15, name: "Internacional", id: "1936", pts: 13, j: 12, v: 3, e: 4, d: 5, gp: 10, gc: 12, sg: -2 },
+      { pos: 16, name: "Cruzeiro", id: "2022", pts: 13, j: 12, v: 3, e: 4, d: 5, gp: 16, gc: 21, sg: -5 },
+      { pos: 17, name: "Corinthians", id: "874", pts: 12, j: 12, v: 2, e: 6, d: 4, gp:  8, gc: 11, sg: -3, zone: "relegation", highlight: true },
+      { pos: 18, name: "Mirassol", id: "9169", pts:  9, j: 11, v: 2, e: 3, d: 6, gp: 13, gc: 17, sg: -4, zone: "relegation" },
+      { pos: 19, name: "Remo", id: "4936", pts:  8, j: 11, v: 1, e: 5, d: 5, gp: 11, gc: 18, sg: -7, zone: "relegation" },
+      { pos: 20, name: "Chapecoense", id: "9318", pts:  8, j: 11, v: 1, e: 5, d: 5, gp: 11, gc: 22, sg: -11, zone: "relegation" },
     ];
 
-    // Corinthians team ID: 874
+    // Last 6 Corinthians matches — via get_team_schedule(team_id=874)
     const matches = [
-      { date: "2026-01-28", home: "Corinthians", away: "Cruzeiro",    hs: 2, as: 0, hid: "874",  aid: "2022", result: "W", isHome: true  },
-      { date: "2026-02-05", home: "Fluminense",  away: "Corinthians", hs: 2, as: 1, hid: "3445", aid: "874",  result: "L", isHome: false },
-      { date: "2026-02-12", home: "Corinthians", away: "Vasco da Gama", hs: 0, as: 0, hid: "874", aid: "3454", result: "D", isHome: true  },
-      { date: "2026-02-26", home: "Corinthians", away: "Palmeiras",   hs: 2, as: 1, hid: "874",  aid: "2029", result: "W", isHome: true  },
+      { date: "2026-03-20", home: "Chapecoense", away: "Corinthians", hs: 0, as: 0, hid: "9318", aid: "874", result: "D", isHome: false },
+      { date: "2026-03-22", home: "Corinthians", away: "Flamengo", hs: 1, as: 1, hid: "874", aid: "819", result: "D", isHome: true },
+      { date: "2026-04-02", home: "Fluminense", away: "Corinthians", hs: 3, as: 1, hid: "3445", aid: "874", result: "L", isHome: false },
+      { date: "2026-04-05", home: "Corinthians", away: "Internacional", hs: 0, as: 1, hid: "874", aid: "1936", result: "L", isHome: true },
+      { date: "2026-04-12", home: "Corinthians", away: "Palmeiras", hs: 0, as: 0, hid: "874", aid: "2029", result: "D", isHome: true },
+      { date: "2026-04-18", home: "Vitória", away: "Corinthians", hs: 0, as: 0, hid: "3457", aid: "874", result: "D", isHome: false },
     ];
 
+    // Real squad — via get_team_profile(team_id=874)
     const squad = {
       goalkeepers: [
-        { name: "Hugo Souza",       jersey: "1",  age: 26, nat: "Brazil"    },
-        { name: "Matheus Donelli",  jersey: "24", age: 23, nat: "Brazil"    },
-        { name: "Felipe Longo",     jersey: "40", age: 20, nat: "Brazil"    },
+        { name: "Hugo Souza", jersey: "1", age: 27, nat: "Brazil" },
+        { name: "Kauê Camargo", jersey: "51", age: 22, nat: "Brazil" },
+        { name: "Felipe Longo", jersey: "40", age: 21, nat: "Brazil" },
+        { name: "Matheus Corrêa", jersey: "50", age: 20, nat: "Brazil" },
       ],
       defenders: [
-        { name: "Félix Torres",     jersey: "3",  age: 28, nat: "Ecuador"   },
-        { name: "Cacá",             jersey: "26", age: 25, nat: "Brazil"    },
-        { name: "André Ramalho",    jersey: "4",  age: 33, nat: "Brazil"    },
-        { name: "Gustavo Henrique", jersey: "15", age: 32, nat: "Brazil"    },
-        { name: "Matheuzinho",      jersey: "2",  age: 25, nat: "Brazil"    },
-        { name: "Hugo",             jersey: "6",  age: 24, nat: "Brazil"    },
-        { name: "Matheus Bidu",     jersey: "38", age: 26, nat: "Brazil"    },
-        { name: "Fabrizio Angileri",jersey: "14", age: 32, nat: "Argentina" },
+        { name: "Gustavo Henrique", jersey: "13", age: 33, nat: "Brazil" },
+        { name: "Gabriel Paulista", jersey: "3", age: 35, nat: "Brazil" },
+        { name: "André Ramalho", jersey: "5", age: 34, nat: "Brazil" },
+        { name: "Fabrizio Angileri", jersey: "26", age: 32, nat: "Argentina" },
+        { name: "Mateuzinho", jersey: "2", age: 25, nat: "Brazil" },
+        { name: "Matheus Bidu", jersey: "21", age: 26, nat: "Brazil" },
+        { name: "Hugo", jersey: "46", age: 28, nat: "Brazil" },
+        { name: "Pedro Milans", jersey: "20", age: 24, nat: "Uruguay" },
+        { name: "João Pedro", jersey: "4", age: 22, nat: "Brazil" },
+        { name: "Guilherme Pellegrin Almeida", jersey: "62", age: 19, nat: "Brazil" },
       ],
       midfielders: [
-        { name: "José Martínez",    jersey: "5",  age: 31, nat: "Venezuela" },
-        { name: "Raniele",          jersey: "8",  age: 29, nat: "Brazil"    },
-        { name: "Rodrigo Garro",    jersey: "77", age: 28, nat: "Argentina" },
-        { name: "Igor Coronado",    jersey: "20", age: 33, nat: "Brazil"    },
-        { name: "Maycon",           jersey: "7",  age: 28, nat: "Brazil"    },
-        { name: "Breno Bidon",      jersey: "32", age: 20, nat: "Brazil"    },
-        { name: "Charles",          jersey: "23", age: 30, nat: "Brazil"    },
+        { name: "André Carrillo", jersey: "19", age: 34, nat: "Peru" },
+        { name: "Jesse Lingard", jersey: "77", age: 33, nat: "England" },
+        { name: "Allan", jersey: "29", age: 29, nat: "Brazil" },
+        { name: "Raniele", jersey: "14", age: 29, nat: "Brazil" },
+        { name: "Charles", jersey: "35", age: 29, nat: "Brazil" },
+        { name: "Rodrigo Garro", jersey: "8", age: 28, nat: "Argentina" },
+        { name: "Breno Bidon", jersey: "7", age: 21, nat: "Brazil" },
+        { name: "Luiz Gustavo", jersey: "54", age: 20, nat: "Brazil" },
+        { name: "André", jersey: "49", age: 19, nat: "Brazil" },
+        { name: "Luiz Fabio", jersey: "89", age: 19, nat: "Brazil" },
       ],
       forwards: [
-        { name: "Yuri Alberto",     jersey: "9",  age: 25, nat: "Brazil"    },
-        { name: "Memphis Depay",    jersey: "10", age: 32, nat: "Netherlands"},
-        { name: "Ángel Romero",     jersey: "11", age: 33, nat: "Paraguay"  },
-        { name: "Talles Magno",     jersey: "18", age: 23, nat: "Brazil"    },
-        { name: "Pedro Raul",       jersey: "19", age: 29, nat: "Brazil"    },
-        { name: "Giovane",          jersey: "43", age: 21, nat: "Brazil"    },
+        { name: "Zakaria Labyad", jersey: "52", age: 33, nat: "Morocco" },
+        { name: "Memphis Depay", jersey: "10", age: 32, nat: "Netherlands" },
+        { name: "Vitinho", jersey: "11", age: 32, nat: "Brazil" },
+        { name: "Pedro Raúl", jersey: "18", age: 29, nat: "Brazil" },
+        { name: "Yuri Alberto", jersey: "9", age: 25, nat: "Brazil" },
+        { name: "Kaio", jersey: "37", age: 22, nat: "Brazil" },
+        { name: "Kayke Ferrari", jersey: "31", age: 21, nat: "Brazil" },
+        { name: "Gui Negão", jersey: "56", age: 19, nat: "Brazil" },
+        { name: "Nicolas Araújo", jersey: "57", age: 19, nat: "Brazil" },
+        { name: "Christian Santos", jersey: "78", age: 19, nat: "Brazil" },
       ],
     };
+
 
     // === RENDER FUNCTIONS ===
 
@@ -882,7 +919,8 @@
       const flagMap = {
         'Brazil': '🇧🇷', 'Argentina': '🇦🇷', 'Paraguay': '🇵🇾', 'Colombia': '🇨🇴',
         'Peru': '🇵🇪', 'Denmark': '🇩🇰', 'Belgium': '🇧🇪', 'Venezuela': '🇻🇪',
-        'Ecuador': '🇪🇨', 'Netherlands': '🇳🇱', 'Honduras': '🇭🇳'
+        'Ecuador': '🇪🇨', 'Netherlands': '🇳🇱', 'Honduras': '🇭🇳',
+        'Uruguay': '🇺🇾', 'England': '🏴󠁧󠁢󠁥󠁮󠁧󠁿', 'Morocco': '🇲🇦'
       };
 
       Object.entries(positions).forEach(([key, config]) => {
